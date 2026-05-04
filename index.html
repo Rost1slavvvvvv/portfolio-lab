@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-uzhnu" data-aos="fade-down" data-aos-duration="800">
+        <div class="container-aboba header-flex-cs2">
+            <a href="#" class="logo-maserati">&lt;RF /&gt;</a>
+            
+            <div class="desktop-nav-clash">
+                <nav class="nav-links-brawl">
+                    <a href="#about" class="nav-item-donk">About</a>
+                    <a href="#work" class="nav-item-donk">Work</a>
+                    <a href="#testimonials" class="nav-item-donk">Testimonials</a>
+                    <a href="#contact" class="nav-item-donk">Contact</a>
+                </nav>
+                <div class="line-separator-mendix"></div>
+                <div class="top-buttons-clash">
+                    <button class="theme-btn-s1mple theme-btn-trigger">
+                        <svg class="sun-bro" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="moon-bro" style="display: none;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            <line x1="19" y1="3" x2="19" y2="7"></line>
+                            <line x1="17" y1="5" x2="21" y2="5"></line>
+                        </svg>
+                    </button>
+                    <button class="btn-cv-maserati">Download CV</button>
+                </div>
+            </div>
+
+            <button class="burger-brawl" id="burger-brawl">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-menu-clash" id="mobile-menu-clash">
+        <div class="mob-header-aboba">
+            <a href="#" class="logo-maserati">&lt;RF /&gt;</a>
+            <button class="close-mob-aboba" id="close-mob-aboba">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <nav class="mob-nav-cs2">
+            <a href="#about" class="mob-link-donk">About</a>
+            <a href="#work" class="mob-link-donk">Work</a>
+            <a href="#testimonials" class="mob-link-donk">Testimonials</a>
+            <a href="#contact" class="mob-link-donk">Contact</a>
+        </nav>
+        <div class="mob-line-separator"></div>
+        <div class="mob-footer-maserati">
+            <div class="mob-theme-box">
+                <span class="mob-theme-txt">Switch Theme</span>
+                <button class="theme-btn-s1mple theme-btn-trigger">
+                    <svg class="sun-bro" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-bro" style="display: none;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        <line x1="19" y1="3" x2="19" y2="7"></line>
+                        <line x1="17" y1="5" x2="21" y2="5"></line>
+                    </svg>
+                </button>
+            </div>
+            <button class="btn-cv-maserati btn-full-width-gigachad">Download CV</button>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero-section-sigma" id="home">
+            <div class="container-aboba hero-flex-brawl">
+                <div class="hero-text-box-cs2" data-aos="fade-right" data-aos-duration="800">
+                    <div class="hero-titles-donk">
+                        <h1 class="title-gigachad">Hi, I'm Rostyslav <span class="hand-wave-lol">👋</span></h1>
+                        <p class="desc-uzhnu-ist">I'm a 1st-year Information Systems and Technologies student at UzhNU with a strong passion for programming and web development. I focus on creating responsive, user-friendly digital experiences and functional applications using HTML, CSS, JavaScript, and C#. I'm constantly learning new technologies and striving to build cutting-edge solutions.</p>
+                    </div>
+                    
+                    <div class="info-box-mendix">
+                        <div class="info-item-aboba">
+                            <div class="info-icon-s1mple">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <span>Uzhhorod, Ukraine</span>
+                        </div>
+                        <div class="info-item-aboba">
+                            <div class="info-icon-s1mple">
+                                <div class="dot-online-cs2"></div>
+                            </div>
+                            <span>Available for new projects</span>
+                        </div>
+                    </div>
+
+                    <div class="socials-flex-clash">
+                        <a href="#" class="social-link-maserati">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link-maserati">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link-maserati">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"></path>
+                                <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"></path>
+                                <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"></path>
+                                <path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"></path>
+                                <path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="pic-wrapper-anime" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                    <div class="pic-bg-aboba"></div>
+                    <img src="Я.jpg" alt="я" class="my-face-sigma">
+                </div>
+            </div>
+        </section>
+
+        <section class="about-me-kingdom" id="about">
+            <div class="container-aboba about-flex-cs2">
+                <div class="tag-wrap-aboba" data-aos="fade-up" data-aos-duration="600">
+                    <span class="badge-sigma">About me</span>
+                </div>
+                
+                <div class="about-grid-brawl">
+                    <div class="about-pic-col-donk" data-aos="fade-right" data-aos-duration="800">
+                        <div class="about-pic-wrap-anime">
+                            <div class="about-pic-bg-maserati"></div>
+                            <img src="Я2.jpg" alt="Rostyslav" class="about-pic-sigma">
+                        </div>
+                    </div>
+                    
+                    <div class="about-txt-col-mendix" data-aos="fade-left" data-aos-duration="800">
+                        <h2 class="about-title-gigachad">Curious about me? Here you have it:</h2>
+                        
+                        <div class="about-p-box-cs2">
+                            <p>I'm a dedicated student and aspiring full-stack developer with a focus on building efficient and visually appealing digital solutions. I am deeply interested in the technical aspects of software engineering, striving for clean, maintainable code.</p>
+                            
+                            <p>My journey into programming began with an interest in modifying games and learning basic web structures. Since then, I've expanded my knowledge significantly, exploring HTML, CSS, JavaScript, and diving into languages like C# and Java as part of my university coursework. I enjoy tackling complex problems, whether it's debugging a physics simulation or structuring a responsive layout.</p>
+                            
+                            <p>I am a proponent of continuous learning. Beyond formal education, I actively seek out new technologies and best practices to improve my development skills. I appreciate good design and aim to create interfaces that are not only functional but also intuitive for the user.</p>
+                            
+                            <p>When I'm not coding or studying, you might find me exploring the nuances of automotive design, particularly brands like Maserati, or trying out new strategies in CS2. I value collaboration and often work with my groupmates to find creative solutions to academic challenges.</p>
+                        </div>
+                        
+                        <div class="quick-bits-clash">
+                            <p class="bits-title-donk">Finally, some quick bits about me.</p>
+                            <ul class="bits-list-aboba">
+                                <li>Information Systems and Tech student at UzhNU</li>
+                                <li>Enthusiast of C#, HTML, CSS, and JS</li>
+                                <li>Avid learner and problem solver</li>
+                                <li>Passionate about automotive aesthetics</li>
+                            </ul>
+                        </div>
+                        
+                        <p class="about-end-s1mple">One last thing, I'm eager to apply my skills to real-world projects, so feel free to reach out and say hello! I promise I don't bite 😉</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-arena-cs2" id="skills">
+            <div class="container-aboba skills-flex-donk">
+                <div class="tag-wrap-aboba" data-aos="fade-up" data-aos-duration="600">
+                    <span class="badge-sigma">Skills</span>
+                </div>
+                
+                <h2 class="skills-sub-maserati" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">The skills, tools and technologies I am really good at:</h2>
+                
+                <div class="skills-grid-brawl" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="tech-box-aboba">
+                        <div class="tech-icon-mendix">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+                        </div>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="tech-box-aboba">
+                        <div class="tech-icon-mendix">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">
+                        </div>
+                        <span>HTML5</span>
+                    </div>
+
+                    <div class="tech-box-aboba">
+                        <div class="tech-icon-mendix">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">
+                        </div>
+                        <span>CSS3</span>
+                    </div>
+
+                    <div class="tech-box-aboba">
+                        <div class="tech-icon-mendix">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#">
+                        </div>
+                        <span>C#</span>
+                    </div>
+
+                    <div class="tech-box-aboba">
+                        <div class="tech-icon-mendix">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma">
+                        </div>
+                        <span>Figma</span>
+                    </div>
+
+                    <div class="tech-box-aboba">
+                        <div class="tech-icon-mendix">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git">
+                        </div>
+                        <span>Git</span>
+                    </div>
+
+                    <div class="tech-box-aboba">
+                        <div class="tech-icon-mendix">
+                            <svg viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16 80L16 96C16 104.837 23.1634 112 32 112H96C104.837 112 112 104.837 112 96L112 80H16Z" fill="#F59E0B"/>
+                                <path d="M16 80L8 40L36 56L64 16L92 56L120 40L112 80H16Z" fill="#FBBF24"/>
+                                <circle cx="64" cy="24" r="8" fill="#EF4444"/>
+                                <circle cx="32" cy="60" r="6" fill="#3B82F6"/>
+                                <circle cx="96" cy="60" r="6" fill="#3B82F6"/>
+                            </svg>
+                        </div>
+                        <span>Clash Royale</span>
+                    </div>
+
+                    <div class="tech-box-aboba">
+                        <div class="tech-icon-mendix">
+                            <svg viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M64 8L82.5 45.5L124 51.5L94 80.5L101 122L64 102.5L27 122L34 80.5L4 51.5L45.5 45.5L64 8Z" fill="#FCD34D"/>
+                                <circle cx="48" cy="64" r="8" fill="#111827"/>
+                                <circle cx="80" cy="64" r="8" fill="#111827"/>
+                                <path d="M56 80H72L68 96H60L56 80Z" fill="#111827"/>
+                            </svg>
+                        </div>
+                        <span>Brawl Stars</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-garage-maserati" id="work">
+            <div class="container-aboba proj-flex-cs2">
+                <div class="tag-wrap-aboba" data-aos="fade-up" data-aos-duration="600">
+                    <span class="badge-sigma">Work</span>
+                </div>
+                
+                <h2 class="proj-sub-donk" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">Some of the noteworthy projects I have built:</h2>
+                
+                <div class="proj-card-aboba" data-aos="fade-up" data-aos-duration="800">
+                    <div class="proj-pic-wrap-anime">
+                        <img src="Калькулятор.png" alt="Coffee Calculator Project" class="proj-pic-sigma">
+                    </div>
+                    <div class="proj-info-clash">
+                        <h3 class="proj-title-gigachad">Coffee-Themed Interactive Calculator</h3>
+                        <p class="proj-desc-mendix">A fully functional, interactive web calculator designed with a unique beige and brown coffee-themed aesthetic. Built to handle complex calculations while providing an engaging user experience. The interface is fully responsive.</p>
+                        <div class="proj-tech-box-brawl">
+                            <span class="badge-tech-cs2">HTML</span>
+                            <span class="badge-tech-cs2">CSS</span>
+                            <span class="badge-tech-cs2">JavaScript</span>
+                        </div>
+                        <a href="#" class="proj-link-maserati" aria-label="View Project">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="proj-card-aboba card-reverse-s1mple" data-aos="fade-up" data-aos-duration="800">
+                    <div class="proj-pic-wrap-anime">
+                        <img src="Фотошоп.png" alt="Adobe Photoshop Digital Art" class="proj-pic-sigma">
+                    </div>
+                     <div class="proj-info-clash">
+                        <h3 class="proj-title-gigachad">Creative Vector & Collage Art</h3>
+                        <p class="proj-desc-mendix">Designed various digital art pieces, photo collages, and vector graphics using Adobe Photoshop 2024. Focused on mastering complex masking techniques, gradient adjustments, and typography to deliver visually striking compositions for both academic and personal projects.</p>
+                        <div class="proj-tech-box-brawl">
+                            <span class="badge-tech-cs2">Adobe Photoshop</span>
+                            <span class="badge-tech-cs2">Graphic Design</span>
+                            <span class="badge-tech-cs2">Vector Art</span>
+                        </div>
+                        <a href="#" class="proj-link-maserati" aria-label="View Project">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="proj-card-aboba" data-aos="fade-up" data-aos-duration="800">
+                    <div class="proj-pic-wrap-anime">
+                        <img src="maserati.jpg" alt="Custom Maserati Branding" class="proj-pic-sigma">
+                    </div>
+                    <div class="proj-info-clash">
+                        <h3 class="proj-title-gigachad">Maserati Digital Branding (Gaming)</h3>
+                        <p class="proj-desc-mendix">Crafted highly detailed, custom Minecraft skins and accompanying digital graphics featuring the iconic Maserati trident logo and brand aesthetic. This project blended automotive passion with gaming culture through careful pixel-perfect editing and layout design.</p>
+                        <div class="proj-tech-box-brawl">
+                            <span class="badge-tech-cs2">Pixel Art</span>
+                            <span class="badge-tech-cs2">Branding</span>
+                            <span class="badge-tech-cs2">Design</span>
+                        </div>
+                        <a href="#" class="proj-link-maserati" aria-label="View Project">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews-uzhnu-style" id="testimonials">
+            <div class="container-aboba review-flex-cs2">
+                <div class="tag-wrap-aboba" data-aos="fade-up" data-aos-duration="600">
+                    <span class="badge-sigma">Testimonials</span>
+                </div>
+                
+                <h2 class="review-sub-donk" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">Nice things people have said about me:</h2>
+                
+                <div class="review-grid-brawl" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="review-card-aboba">
+                        <div class="review-ava-s1mple">
+                            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="32" fill="#E5E7EB"/>
+                                <path d="M32 36C38.6274 36 44 30.6274 44 24C44 17.3726 38.6274 12 32 12C25.3726 12 20 17.3726 20 24C20 30.6274 25.3726 36 32 36Z" fill="#9CA3AF"/>
+                                <path d="M14.6667 56C14.6667 46.4267 22.4267 38.6667 32 38.6667C41.5733 38.6667 49.3333 46.4267 49.3333 56H14.6667Z" fill="#9CA3AF"/>
+                            </svg>
+                        </div>
+                        <p class="review-txt-mendix">"Rostyslav is a highly motivated student. His ability to quickly grasp complex concepts like the Newton-Leibniz formula and apply them is impressive. He's always eager to collaborate and help his groupmates."</p>
+                        <div class="review-author-clash">
+                            <span class="author-nm-gigachad">University Instructor</span>
+                            <span class="author-role-maserati">UzhNU, Faculty of IST</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card-aboba">
+                        <div class="review-ava-s1mple">
+                            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="32" fill="#E5E7EB"/>
+                                <path d="M32 36C38.6274 36 44 30.6274 44 24C44 17.3726 38.6274 12 32 12C25.3726 12 20 17.3726 20 24C20 30.6274 25.3726 36 32 36Z" fill="#9CA3AF"/>
+                                <path d="M14.6667 56C14.6667 46.4267 22.4267 38.6667 32 38.6667C41.5733 38.6667 49.3333 46.4267 49.3333 56H14.6667Z" fill="#9CA3AF"/>
+                            </svg>
+                        </div>
+                        <p class="review-txt-mendix">"Great guy, highly recommended for any front-end development job! His skills are top-notch and he will be an amazing addition to any team. He really cares about the project being a success."</p>
+                        <div class="review-author-clash">
+                            <span class="author-nm-gigachad">Project Collaborator</span>
+                            <span class="author-role-maserati">Freelance Partner</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card-aboba">
+                        <div class="review-ava-s1mple">
+                            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="32" fill="#E5E7EB"/>
+                                <path d="M32 36C38.6274 36 44 30.6274 44 24C44 17.3726 38.6274 12 32 12C25.3726 12 20 17.3726 20 24C20 30.6274 25.3726 36 32 36Z" fill="#9CA3AF"/>
+                                <path d="M14.6667 56C14.6667 46.4267 22.4267 38.6667 32 38.6667C41.5733 38.6667 49.3333 46.4267 49.3333 56H14.6667Z" fill="#9CA3AF"/>
+                            </svg>
+                        </div>
+                        <p class="review-txt-mendix">"Rostyslav is extremely easy and pleasant to work with. He has a great eye for design, as seen in his coffee-themed calculator project. He delivers clean code and functional solutions."</p>
+                        <div class="review-author-clash">
+                            <span class="author-nm-gigachad">Fellow Student</span>
+                            <span class="author-role-maserati">UzhNU</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-base-clash" id="contact">
+            <div class="container-aboba contact-flex-cs2">
+                <div class="tag-wrap-aboba" data-aos="fade-up" data-aos-duration="600">
+                    <span class="badge-sigma">Get in touch</span>
+                </div>
+                
+                <h2 class="contact-sub-donk" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">What's next? Feel free to reach out to me if you're looking for a developer, have a query, or simply want to connect.</h2>
+                
+                <div class="contact-info-aboba" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="contact-row-brawl">
+                        <div class="contact-left-s1mple">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span class="contact-txt-gigachad">furiv.rostyslav@example.com</span>
+                        </div>
+                        <button class="copy-btn-ninja" aria-label="Copy Email">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    
+                    <div class="contact-row-brawl">
+                        <div class="contact-left-s1mple">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <span class="contact-txt-gigachad">+380 50 123 4567</span>
+                        </div>
+                        <button class="copy-btn-ninja" aria-label="Copy Phone">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="contact-soc-maserati" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                    <p>You may also find me on these platforms!</p>
+                    <div class="socials-flex-clash">
+                        <a href="#" class="social-link-maserati" aria-label="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link-maserati" aria-label="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link-maserati" aria-label="Figma">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"></path>
+                                <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"></path>
+                                <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"></path>
+                                <path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"></path>
+                                <path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-uzhnu">
+        <div class="container-aboba footer-flex-cs2">
+            <p>&copy; 2026 | Designed and coded with ❤️ by Rostyslav Furiv</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

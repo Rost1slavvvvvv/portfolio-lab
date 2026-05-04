@@ -1,0 +1,1026 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #111827;
+    background-color: #ffffff;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    overflow-x: hidden;
+}
+
+.container-aboba {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.badge-sigma {
+    background-color: #E5E7EB;
+    color: #4B5563;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 4px 20px;
+    border-radius: 12px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.header-uzhnu {
+    width: 100%;
+    padding: 16px 0;
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: background-color 0.3s ease;
+}
+
+.header-flex-cs2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-maserati {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #111827;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.desktop-nav-clash {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-links-brawl {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-item-donk {
+    text-decoration: none;
+    color: #4B5563;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-item-donk:hover {
+    color: #111827;
+}
+
+.top-buttons-clash {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.theme-btn-s1mple {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #4B5563;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.3s ease;
+}
+
+.theme-btn-s1mple:hover {
+    color: #111827;
+}
+
+.line-separator-mendix {
+    width: 1px;
+    height: 24px;
+    background-color: #E5E7EB;
+    transition: background-color 0.3s ease;
+}
+
+.btn-cv-maserati {
+    background-color: #111827;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-cv-maserati:hover {
+    background-color: #374151;
+}
+
+.burger-brawl {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #4B5563;
+}
+
+.mobile-menu-clash {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    transform: translateX(100%);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.mobile-menu-clash.open {
+    transform: translateX(0);
+}
+
+.mob-header-aboba {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.close-mob-aboba {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #4B5563;
+}
+
+.mob-nav-cs2 {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.mob-link-donk {
+    text-decoration: none;
+    color: #4B5563;
+    font-size: 18px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.mob-line-separator {
+    width: 100%;
+    height: 1px;
+    background-color: #E5E7EB;
+    margin: 24px 0;
+    transition: background-color 0.3s ease;
+}
+
+.mob-footer-maserati {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-bottom: 24px;
+}
+
+.mob-theme-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.mob-theme-txt {
+    font-size: 16px;
+    color: #4B5563;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.btn-full-width-gigachad {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 16px;
+}
+
+.hero-section-sigma {
+    width: 100%;
+    padding: 96px 0;
+    background-color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+
+.hero-flex-brawl {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+}
+
+.hero-text-box-cs2 {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    max-width: 768px;
+}
+
+.hero-titles-donk {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.title-gigachad {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    color: #111827;
+    transition: color 0.3s ease;
+}
+
+.desc-uzhnu-ist {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #4B5563;
+    transition: color 0.3s ease;
+}
+
+.info-box-mendix {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.info-item-aboba {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    color: #4B5563;
+    transition: color 0.3s ease;
+}
+
+.info-icon-s1mple {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+}
+
+.dot-online-cs2 {
+    width: 8px;
+    height: 8px;
+    background-color: #10B981;
+    border-radius: 50%;
+}
+
+.socials-flex-clash {
+    display: flex;
+    gap: 16px;
+}
+
+.social-link-maserati {
+    color: #4B5563;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.3s ease;
+}
+
+.social-link-maserati:hover {
+    color: #111827;
+}
+
+.pic-wrapper-anime {
+    position: relative;
+    width: 320px;
+    height: 360px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.pic-bg-aboba {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 280px;
+    height: 320px;
+    background-color: #E5E7EB;
+    transition: background-color 0.3s ease;
+}
+
+.my-face-sigma {
+    position: relative;
+    width: 280px;
+    height: 320px;
+    object-fit: cover;
+    z-index: 1;
+    border: 8px solid #ffffff;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.about-me-kingdom {
+    width: 100%;
+    padding: 96px 0;
+    background-color: #F9FAFB;
+    transition: background-color 0.3s ease;
+}
+
+.about-flex-cs2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+}
+
+.tag-wrap-aboba {
+    display: flex;
+    justify-content: center;
+}
+
+.about-grid-brawl {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 48px;
+}
+
+.about-pic-col-donk {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.about-pic-wrap-anime {
+    position: relative;
+    width: 440px;
+    height: 520px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.about-pic-bg-maserati {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 400px;
+    height: 480px;
+    background-color: #E5E7EB;
+    transition: background-color 0.3s ease;
+}
+
+.about-pic-sigma {
+    position: relative;
+    width: 400px;
+    height: 480px;
+    object-fit: cover;
+    z-index: 1;
+    border: 8px solid #F9FAFB;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.about-txt-col-mendix {
+    flex: 1;
+    max-width: 584px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.about-title-gigachad {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+    color: #111827;
+    transition: color 0.3s ease;
+}
+
+.about-p-box-cs2 {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.about-p-box-cs2 p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #4B5563;
+    transition: color 0.3s ease;
+}
+
+.quick-bits-clash {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.bits-title-donk {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #4B5563;
+    transition: color 0.3s ease;
+}
+
+.bits-list-aboba {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.bits-list-aboba li {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #4B5563;
+    position: relative;
+    padding-left: 20px;
+    transition: color 0.3s ease;
+}
+
+.bits-list-aboba li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #4B5563;
+    transition: color 0.3s ease;
+}
+
+.about-end-s1mple {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #4B5563;
+    transition: color 0.3s ease;
+}
+
+.skills-arena-cs2 {
+    width: 100%;
+    padding: 96px 0;
+    background-color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+
+.skills-flex-donk {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.skills-sub-maserati {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #4B5563;
+    margin-bottom: 32px;
+    text-align: center;
+    transition: color 0.3s ease;
+}
+
+.skills-grid-brawl {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    row-gap: 48px;
+    column-gap: 32px;
+    width: 100%;
+    max-width: 1216px; 
+    justify-items: center;
+}
+
+.tech-box-aboba {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 88px; 
+}
+
+.tech-icon-mendix {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tech-icon-mendix img,
+.tech-icon-mendix svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+    transition: transform 0.3s ease;
+}
+
+.tech-box-aboba:hover .tech-icon-mendix img,
+.tech-box-aboba:hover .tech-icon-mendix svg {
+    transform: translateY(-5px) scale(1.1);
+}
+
+.tech-box-aboba span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #4B5563;
+    text-align: center;
+    line-height: 1.2;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    height: 34px;
+    width: 100%; 
+    transition: color 0.3s ease;
+}
+
+.projects-garage-maserati {
+    width: 100%;
+    padding: 96px 0;
+    background-color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+
+.proj-flex-cs2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+}
+
+.proj-sub-donk {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #4B5563;
+    margin-bottom: 0px; 
+    text-align: center;
+    transition: color 0.3s ease;
+}
+
+.proj-card-aboba {
+    display: flex;
+    width: 100%;
+    max-width: 1152px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.1), 0px 2px 4px -1px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-reverse-s1mple {
+    flex-direction: row-reverse;
+}
+
+.proj-pic-wrap-anime {
+    width: 50%;
+    background-color: #F9FAFB;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+    border-right: 1px solid #F3F4F6;
+    transition: background-color 0.3s ease;
+}
+
+.card-reverse-s1mple .proj-pic-wrap-anime {
+    border-right: none;
+    border-left: 1px solid #F3F4F6;
+}
+
+.proj-pic-sigma {
+    width: 480px;
+    height: 384px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1), 0px 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.proj-info-clash {
+    width: 50%;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+}
+
+.proj-title-gigachad {
+    font-size: 20px;
+    font-weight: 600;
+    color: #111827;
+    transition: color 0.3s ease;
+}
+
+.proj-desc-mendix {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #4B5563;
+    transition: color 0.3s ease;
+}
+
+.proj-tech-box-brawl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.badge-tech-cs2 {
+    background-color: #E5E7EB;
+    color: #4B5563;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 4px 20px;
+    border-radius: 12px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.proj-link-maserati {
+    color: #4B5563;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.3s ease;
+    margin-top: auto;
+}
+
+.proj-link-maserati:hover {
+    color: #111827;
+}
+
+.reviews-uzhnu-style {
+    width: 100%;
+    padding: 96px 0;
+    background-color: #F9FAFB;
+    transition: background-color 0.3s ease;
+}
+
+.review-flex-cs2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+}
+
+.review-sub-donk {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #4B5563;
+    margin-bottom: 0px; 
+    text-align: center;
+    transition: color 0.3s ease;
+}
+
+.review-grid-brawl {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    width: 100%;
+    max-width: 1216px;
+}
+
+.review-card-aboba {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+    box-shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.1), 0px 2px 4px -1px rgba(0, 0, 0, 0.06);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-ava-s1mple {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.review-txt-mendix {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #4B5563;
+    flex-grow: 1;
+    transition: color 0.3s ease;
+}
+
+.review-author-clash {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.author-nm-gigachad {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+    transition: color 0.3s ease;
+}
+
+.author-role-maserati {
+    font-size: 14px;
+    color: #6B7280;
+    transition: color 0.3s ease;
+}
+
+.contact-base-clash {
+    width: 100%;
+    padding: 96px 0;
+    background-color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+
+.contact-flex-cs2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.contact-sub-donk {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #4B5563;
+    max-width: 576px;
+    text-align: center;
+    transition: color 0.3s ease;
+}
+
+.contact-info-aboba {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin: 48px 0;
+}
+
+.contact-row-brawl {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: center;
+}
+
+.contact-left-s1mple {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.contact-txt-gigachad {
+    font-size: 36px;
+    font-weight: 600;
+    color: #111827;
+    transition: color 0.3s ease;
+}
+
+.copy-btn-ninja {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #4B5563;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.3s ease;
+    padding: 8px;
+}
+
+.copy-btn-ninja:hover {
+    color: #111827;
+}
+
+.contact-soc-maserati {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-soc-maserati p {
+    font-size: 16px;
+    color: #4B5563;
+    transition: color 0.3s ease;
+    margin-bottom: 8px;
+}
+
+/* --- ФУТЕР (FOOTER) --- */
+.footer-uzhnu {
+    width: 100%;
+    padding: 24px 0;
+    background-color: #F9FAFB;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.footer-flex-cs2 p {
+    font-size: 14px;
+    color: #4B5563;
+    transition: color 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .header-container { padding: 0 16px; }
+    .desktop-nav-clash { display: none; }
+    .burger-brawl { display: block; }
+
+    .hero-section-sigma, .about-me-kingdom, .skills-arena-cs2, .projects-garage-maserati, .reviews-uzhnu-style, .contact-base-clash {
+        padding: 64px 0;
+    }
+
+    .container-aboba { padding: 0 16px; }
+
+    .hero-flex-brawl {
+        flex-direction: column;
+        text-align: left; 
+    }
+
+    .hero-text-box-cs2 {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .desc-uzhnu-ist { text-align: justify; }
+    .info-box-mendix { align-items: flex-start; }
+    .socials-flex-clash { justify-content: flex-start; }
+
+    .pic-wrapper-anime, .about-pic-wrap-anime {
+        order: -1; 
+        position: relative;
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        aspect-ratio: 4/5;
+        background-color: transparent; 
+        padding: 0;
+        margin: 0 auto 32px auto; 
+        display: block; 
+    }
+
+    .my-face-sigma, .about-pic-sigma {
+        position: absolute;
+        top: 0;
+        left: 20px;
+        width: calc(100% - 40px);
+        height: calc(100% - 20px);
+        margin: 0;
+        display: block;
+        transform: none;
+        border: 8px solid #ffffff;
+    }
+
+    .about-pic-sigma { border-color: #F9FAFB; }
+
+    .pic-bg-aboba, .about-pic-bg-maserati {
+        position: absolute;
+        width: 100%;
+        height: calc(100% - 20px);
+        bottom: 0;
+        left: 0;
+        top: auto;
+        right: auto;
+    }
+
+    .about-grid-brawl { flex-direction: column; }
+    .about-txt-col-mendix {
+        align-items: flex-start;
+        text-align: left;
+    }
+    .about-p-box-cs2 p { text-align: justify; }
+
+    .skills-grid-brawl {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+    }
+
+    .proj-card-aboba, .card-reverse-s1mple { flex-direction: column; }
+    .proj-pic-wrap-anime, .proj-info-clash { width: 100%; }
+    .proj-pic-sigma {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 5/4;
+    }
+    .proj-pic-wrap-anime {
+        border-right: none;
+        border-bottom: 1px solid #F3F4F6;
+        padding: 32px;
+    }
+    .card-reverse-s1mple .proj-pic-wrap-anime {
+        border-left: none;
+        border-bottom: 1px solid #F3F4F6;
+    }
+    .proj-info-clash { padding: 32px; }
+
+    .review-grid-brawl { grid-template-columns: 1fr; }
+
+    .contact-row-brawl {
+        flex-direction: row; 
+        gap: 8px; 
+    }
+    .contact-txt-gigachad { font-size: 16px; }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .skills-grid-brawl { grid-template-columns: repeat(4, 1fr); }
+    .proj-card-aboba, .card-reverse-s1mple { flex-direction: column; }
+    .proj-pic-wrap-anime, .proj-info-clash { width: 100%; }
+    .proj-pic-sigma {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 5/4;
+    }
+    .review-grid-brawl { grid-template-columns: 1fr; }
+    .contact-txt-gigachad { font-size: 24px; }
+}
+
+body.dark-mode {
+    background-color: #030712;
+    color: #f9fafb;
+}
+
+body.dark-mode .header-uzhnu { background-color: #030712; }
+body.dark-mode .logo-maserati { color: #f9fafb; }
+body.dark-mode .nav-item-donk { color: #d1d5db; }
+body.dark-mode .nav-item-donk:hover { color: #ffffff; }
+body.dark-mode .theme-btn-s1mple { color: #d1d5db; }
+body.dark-mode .theme-btn-s1mple:hover { color: #ffffff; }
+body.dark-mode .line-separator-mendix { background-color: #1f2937; }
+body.dark-mode .btn-cv-maserati { background-color: #f9fafb; color: #111827; }
+body.dark-mode .btn-cv-maserati:hover { background-color: #e5e7eb; }
+body.dark-mode .burger-brawl, body.dark-mode .close-mob-aboba { color: #d1d5db; }
+body.dark-mode .mobile-menu-clash { background-color: #030712; }
+body.dark-mode .mob-link-donk { color: #d1d5db; }
+body.dark-mode .mob-link-donk:hover { color: #ffffff; }
+body.dark-mode .mob-line-separator { background-color: #1f2937; }
+body.dark-mode .mob-theme-txt { color: #d1d5db; }
+
+body.dark-mode .hero-section-sigma { background-color: #030712; }
+body.dark-mode .title-gigachad { color: #f9fafb; }
+body.dark-mode .desc-uzhnu-ist, body.dark-mode .info-item-aboba, body.dark-mode .social-link-maserati { color: #d1d5db; }
+body.dark-mode .social-link-maserati:hover { color: #ffffff; }
+body.dark-mode .pic-bg-aboba { background-color: #374151; }
+body.dark-mode .my-face-sigma { border-color: #030712; }
+
+body.dark-mode .about-me-kingdom { background-color: #111827; }
+body.dark-mode .badge-sigma { background-color: #374151; color: #D1D5DB; }
+body.dark-mode .about-title-gigachad { color: #f9fafb; }
+body.dark-mode .about-p-box-cs2 p, body.dark-mode .bits-title-donk, body.dark-mode .bits-list-aboba li, body.dark-mode .about-end-s1mple { color: #d1d5db; }
+body.dark-mode .bits-list-aboba li::before { color: #d1d5db; }
+body.dark-mode .about-pic-bg-maserati { background-color: #374151; }
+body.dark-mode .about-pic-sigma { border-color: #111827; }
+
+body.dark-mode .skills-arena-cs2 { background-color: #030712; }
+body.dark-mode .skills-sub-maserati { color: #d1d5db; }
+body.dark-mode .tech-box-aboba span { color: #d1d5db; }
+body.dark-mode .invert-in-dark { filter: invert(1); }
+
+body.dark-mode .projects-garage-maserati { background-color: #030712; }
+body.dark-mode .proj-sub-donk { color: #d1d5db; }
+body.dark-mode .proj-card-aboba { background-color: #111827; box-shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.5); }
+body.dark-mode .proj-pic-wrap-anime { background-color: #374151; border-color: #1f2937; }
+body.dark-mode .proj-title-gigachad { color: #f9fafb; }
+body.dark-mode .proj-desc-mendix { color: #d1d5db; }
+body.dark-mode .badge-tech-cs2 { background-color: #374151; color: #D1D5DB; }
+body.dark-mode .proj-link-maserati { color: #d1d5db; }
+body.dark-mode .proj-link-maserati:hover { color: #ffffff; }
+
+body.dark-mode .reviews-uzhnu-style { background-color: #111827; }
+body.dark-mode .review-sub-donk { color: #d1d5db; }
+body.dark-mode .review-card-aboba { background-color: #1F2937; box-shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.5); }
+body.dark-mode .review-txt-mendix { color: #D1D5DB; }
+body.dark-mode .author-nm-gigachad { color: #F9FAFB; }
+body.dark-mode .author-role-maserati { color: #9CA3AF; }
+body.dark-mode .review-ava-s1mple svg circle { fill: #374151; }
+body.dark-mode .review-ava-s1mple svg path { fill: #6B7280; }
+
+body.dark-mode .contact-base-clash { background-color: #030712; }
+body.dark-mode .contact-sub-donk { color: #d1d5db; }
+body.dark-mode .contact-txt-gigachad { color: #f9fafb; }
+body.dark-mode .copy-btn-ninja { color: #d1d5db; }
+body.dark-mode .copy-btn-ninja:hover { color: #ffffff; }
+body.dark-mode .contact-soc-maserati p { color: #d1d5db; }
+
+body.dark-mode .footer-uzhnu { background-color: #111827; }
+body.dark-mode .footer-flex-cs2 p { color: #d1d5db; }
+
+@media (max-width: 768px) {
+    body.dark-mode .my-face-sigma { border-color: #030712; }
+    body.dark-mode .about-pic-sigma { border-color: #111827; }
+}
